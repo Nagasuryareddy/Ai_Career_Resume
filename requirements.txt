@@ -1,0 +1,9 @@
+streamlit
+bcrypt
+pdfplumber
+python-dotenv
+openai
+matplotlib
+pandas
+selenium
+webdriver-manager
